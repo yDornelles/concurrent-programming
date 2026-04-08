@@ -1,0 +1,9 @@
+.vscode/
+*.exe
+*.out
+*.o
+*.class
+*.jar
+bin/
+obj/
+dist/
